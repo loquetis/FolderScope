@@ -182,3 +182,8 @@ Both call `build/publish-win-x64.sh`, which fails if the output is anything othe
 - Drag-and-drop from Explorer into a pane uses the same clipboard file list. Drop effects from other apps are best-effort.
 - If you cancel a folder copy, files already written stay in the destination folder.
 - Very long paths go through the `\\?\` prefix for the managed copy. The Recycle Bin API may still reject a path past the classic limit; FolderScope then offers a permanent delete.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report bugs, suggest features, and open a pull request. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+
