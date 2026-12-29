@@ -1,0 +1,68 @@
+name: Bug report
+description: Report a problem with FolderScope
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please fill in as much detail as you can.
+        Do not use this form for security vulnerabilities. See the [security policy](https://github.com/loquetis/FolderScope/security/policy).
+  - type: input
+    id: version
+    attributes:
+      label: FolderScope version
+      description: Shown in About FolderScope, or in CHANGELOG.md for the build you ran.
+      placeholder: "1.2.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      description: FolderScope is a Windows 10/11 x64 desktop app.
+      options:
+        - Windows 11
+        - Windows 10
+        - Other (describe in the details)
+    validations:
+      required: true
+  - type: input
+    id: os_details
+    attributes:
+      label: OS / platform details
+      description: Edition, build number, architecture, DPI scaling, or whether you ran as administrator.
+      placeholder: "Windows 11 24H2 x64, 150% scaling"
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do, including the folder or drive you scanned if that matters?
+      placeholder: |
+        1. Open FolderScope
+        2. Scan ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, screenshots, or other details
+      description: Paste error text, attach screenshots, or include `--scan` / `--self-test` output if relevant.
+      render: shell
+    validations:
+      required: false
