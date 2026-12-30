@@ -187,3 +187,6 @@ Both call `build/publish-win-x64.sh`, which fails if the output is anything othe
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report bugs, suggest features, and open a pull request. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
+## License
+
+MIT, see [LICENSE](LICENSE).
